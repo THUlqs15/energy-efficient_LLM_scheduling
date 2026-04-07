@@ -1,0 +1,380 @@
+[
+  {
+    "req_id": "req_0040",
+    "group": "F",
+    "input_len": 42,
+    "output_len": 182,
+    "ttft_target_ms": 11123.038296247149,
+    "tpot_target_ms": 1189.2270253883917,
+    "arrival_time_s": 0.18631944424885755
+  },
+  {
+    "req_id": "req_0018",
+    "group": "C",
+    "input_len": 165,
+    "output_len": 114,
+    "ttft_target_ms": 1917.7037051747975,
+    "tpot_target_ms": 152.9760332996105,
+    "arrival_time_s": 0.8089207263238112
+  },
+  {
+    "req_id": "req_0035",
+    "group": "E",
+    "input_len": 371,
+    "output_len": 204,
+    "ttft_target_ms": 6651.269589741277,
+    "tpot_target_ms": 669.3716511927778,
+    "arrival_time_s": 0.8324340434041875
+  },
+  {
+    "req_id": "req_0012",
+    "group": "B",
+    "input_len": 442,
+    "output_len": 84,
+    "ttft_target_ms": 870.1809671168826,
+    "tpot_target_ms": 70.95070307714877,
+    "arrival_time_s": 1.3275467748973955
+  },
+  {
+    "req_id": "req_0010",
+    "group": "B",
+    "input_len": 372,
+    "output_len": 101,
+    "ttft_target_ms": 1485.2215206607577,
+    "tpot_target_ms": 135.5317721015147,
+    "arrival_time_s": 1.9088604026228246
+  },
+  {
+    "req_id": "req_0034",
+    "group": "E",
+    "input_len": 163,
+    "output_len": 200,
+    "ttft_target_ms": 12658.344293069877,
+    "tpot_target_ms": 389.874025149834,
+    "arrival_time_s": 1.9397722753604654
+  },
+  {
+    "req_id": "req_0038",
+    "group": "F",
+    "input_len": 375,
+    "output_len": 198,
+    "ttft_target_ms": 7531.068000332947,
+    "tpot_target_ms": 1802.2397467466026,
+    "arrival_time_s": 2.256563049753005
+  },
+  {
+    "req_id": "req_0037",
+    "group": "F",
+    "input_len": 385,
+    "output_len": 83,
+    "ttft_target_ms": 14287.684559100524,
+    "tpot_target_ms": 816.0148309949354,
+    "arrival_time_s": 2.489905369744231
+  },
+  {
+    "req_id": "req_0009",
+    "group": "B",
+    "input_len": 441,
+    "output_len": 88,
+    "ttft_target_ms": 1204.5718362149235,
+    "tpot_target_ms": 54.58243836556622,
+    "arrival_time_s": 2.494365720860025
+  },
+  {
+    "req_id": "req_0028",
+    "group": "D",
+    "input_len": 1024,
+    "output_len": 109,
+    "ttft_target_ms": 3523.0450238129756,
+    "tpot_target_ms": 176.60270569942625,
+    "arrival_time_s": 2.5237364981607984
+  },
+  {
+    "req_id": "req_0016",
+    "group": "C",
+    "input_len": 72,
+    "output_len": 72,
+    "ttft_target_ms": 1802.3295740446579,
+    "tpot_target_ms": 113.23772104230945,
+    "arrival_time_s": 2.943934215321308
+  },
+  {
+    "req_id": "req_0005",
+    "group": "A",
+    "input_len": 83,
+    "output_len": 45,
+    "ttft_target_ms": 487.16392166203434,
+    "tpot_target_ms": 66.82972725563134,
+    "arrival_time_s": 3.024839513897811
+  },
+  {
+    "req_id": "req_0020",
+    "group": "C",
+    "input_len": 213,
+    "output_len": 86,
+    "ttft_target_ms": 2795.6457672049537,
+    "tpot_target_ms": 179.88010102807945,
+    "arrival_time_s": 3.181311494880978
+  },
+  {
+    "req_id": "req_0027",
+    "group": "D",
+    "input_len": 515,
+    "output_len": 248,
+    "ttft_target_ms": 4627.558821134582,
+    "tpot_target_ms": 215.84726268777268,
+    "arrival_time_s": 3.3782741632146323
+  },
+  {
+    "req_id": "req_0000",
+    "group": "A",
+    "input_len": 67,
+    "output_len": 49,
+    "ttft_target_ms": 273.46755614104285,
+    "tpot_target_ms": 56.9768964262572,
+    "arrival_time_s": 3.97824241545089
+  },
+  {
+    "req_id": "req_0023",
+    "group": "D",
+    "input_len": 577,
+    "output_len": 162,
+    "ttft_target_ms": 3144.8578595196104,
+    "tpot_target_ms": 399.03034506002416,
+    "arrival_time_s": 4.676437538803675
+  },
+  {
+    "req_id": "req_0001",
+    "group": "A",
+    "input_len": 77,
+    "output_len": 37,
+    "ttft_target_ms": 377.1477537347119,
+    "tpot_target_ms": 51.58913397408918,
+    "arrival_time_s": 4.730404257820131
+  },
+  {
+    "req_id": "req_0014",
+    "group": "B",
+    "input_len": 381,
+    "output_len": 84,
+    "ttft_target_ms": 962.2602118511157,
+    "tpot_target_ms": 76.9947826784278,
+    "arrival_time_s": 4.73105156917687
+  },
+  {
+    "req_id": "req_0019",
+    "group": "C",
+    "input_len": 127,
+    "output_len": 127,
+    "ttft_target_ms": 2122.736268326302,
+    "tpot_target_ms": 152.54832170458707,
+    "arrival_time_s": 4.879547959225185
+  },
+  {
+    "req_id": "req_0022",
+    "group": "C",
+    "input_len": 76,
+    "output_len": 46,
+    "ttft_target_ms": 1305.6826386965222,
+    "tpot_target_ms": 131.99640034449004,
+    "arrival_time_s": 5.662762699755539
+  },
+  {
+    "req_id": "req_0011",
+    "group": "B",
+    "input_len": 307,
+    "output_len": 112,
+    "ttft_target_ms": 777.9736031100922,
+    "tpot_target_ms": 113.56844442644001,
+    "arrival_time_s": 6.124078427185058
+  },
+  {
+    "req_id": "req_0026",
+    "group": "D",
+    "input_len": 860,
+    "output_len": 92,
+    "ttft_target_ms": 2880.5003859422786,
+    "tpot_target_ms": 189.53943858616742,
+    "arrival_time_s": 6.224824837887215
+  },
+  {
+    "req_id": "req_0039",
+    "group": "F",
+    "input_len": 263,
+    "output_len": 62,
+    "ttft_target_ms": 5033.321711953558,
+    "tpot_target_ms": 156.1310157628995,
+    "arrival_time_s": 6.582627400438765
+  },
+  {
+    "req_id": "req_0024",
+    "group": "D",
+    "input_len": 769,
+    "output_len": 205,
+    "ttft_target_ms": 4582.339106703494,
+    "tpot_target_ms": 152.87025548570492,
+    "arrival_time_s": 6.975989386287976
+  },
+  {
+    "req_id": "req_0003",
+    "group": "A",
+    "input_len": 89,
+    "output_len": 58,
+    "ttft_target_ms": 266.132186612209,
+    "tpot_target_ms": 79.46328419379543,
+    "arrival_time_s": 7.434846989696277
+  },
+  {
+    "req_id": "req_0006",
+    "group": "A",
+    "input_len": 75,
+    "output_len": 56,
+    "ttft_target_ms": 229.0149130500392,
+    "tpot_target_ms": 92.37471831737298,
+    "arrival_time_s": 7.760145606322177
+  },
+  {
+    "req_id": "req_0033",
+    "group": "E",
+    "input_len": 418,
+    "output_len": 84,
+    "ttft_target_ms": 5856.534520678788,
+    "tpot_target_ms": 640.1933243216297,
+    "arrival_time_s": 7.960197341052503
+  },
+  {
+    "req_id": "req_0029",
+    "group": "D",
+    "input_len": 817,
+    "output_len": 227,
+    "ttft_target_ms": 3522.9886459329027,
+    "tpot_target_ms": 199.72777544118327,
+    "arrival_time_s": 8.023375825893881
+  },
+  {
+    "req_id": "req_0036",
+    "group": "E",
+    "input_len": 438,
+    "output_len": 172,
+    "ttft_target_ms": 14643.629060074552,
+    "tpot_target_ms": 950.2394451015238,
+    "arrival_time_s": 8.097031264509408
+  },
+  {
+    "req_id": "req_0025",
+    "group": "D",
+    "input_len": 629,
+    "output_len": 238,
+    "ttft_target_ms": 4654.3653503873265,
+    "tpot_target_ms": 337.71944989790245,
+    "arrival_time_s": 8.115110219979522
+  },
+  {
+    "req_id": "req_0007",
+    "group": "A",
+    "input_len": 97,
+    "output_len": 34,
+    "ttft_target_ms": 418.91953600814537,
+    "tpot_target_ms": 76.81140457273503,
+    "arrival_time_s": 8.514353560828138
+  },
+  {
+    "req_id": "req_0030",
+    "group": "E",
+    "input_len": 210,
+    "output_len": 202,
+    "ttft_target_ms": 14534.997476535027,
+    "tpot_target_ms": 945.7038564327922,
+    "arrival_time_s": 8.533221945627728
+  },
+  {
+    "req_id": "req_0008",
+    "group": "B",
+    "input_len": 296,
+    "output_len": 101,
+    "ttft_target_ms": 1329.4046642529947,
+    "tpot_target_ms": 111.85197523642461,
+    "arrival_time_s": 8.646112467049694
+  },
+  {
+    "req_id": "req_0013",
+    "group": "B",
+    "input_len": 392,
+    "output_len": 73,
+    "ttft_target_ms": 1109.1310056669881,
+    "tpot_target_ms": 67.11386481980969,
+    "arrival_time_s": 8.66154540734326
+  },
+  {
+    "req_id": "req_0031",
+    "group": "E",
+    "input_len": 128,
+    "output_len": 217,
+    "ttft_target_ms": 8241.560570046731,
+    "tpot_target_ms": 313.6337196700826,
+    "arrival_time_s": 8.855876266840728
+  },
+  {
+    "req_id": "req_0017",
+    "group": "C",
+    "input_len": 209,
+    "output_len": 123,
+    "ttft_target_ms": 1629.3557615969557,
+    "tpot_target_ms": 231.087733058976,
+    "arrival_time_s": 9.611305359376471
+  },
+  {
+    "req_id": "req_0015",
+    "group": "B",
+    "input_len": 368,
+    "output_len": 105,
+    "ttft_target_ms": 1342.8519201898096,
+    "tpot_target_ms": 127.59999115462448,
+    "arrival_time_s": 9.838531806930822
+  },
+  {
+    "req_id": "req_0032",
+    "group": "E",
+    "input_len": 313,
+    "output_len": 142,
+    "ttft_target_ms": 7394.5231033805885,
+    "tpot_target_ms": 468.6101147130632,
+    "arrival_time_s": 9.85610019854491
+  },
+  {
+    "req_id": "req_0041",
+    "group": "F",
+    "input_len": 35,
+    "output_len": 50,
+    "ttft_target_ms": 14186.034836314237,
+    "tpot_target_ms": 145.98132074635708,
+    "arrival_time_s": 10.068778610510163
+  },
+  {
+    "req_id": "req_0021",
+    "group": "C",
+    "input_len": 120,
+    "output_len": 49,
+    "ttft_target_ms": 2019.052587352929,
+    "tpot_target_ms": 118.18188243475878,
+    "arrival_time_s": 10.640611785034615
+  },
+  {
+    "req_id": "req_0002",
+    "group": "A",
+    "input_len": 75,
+    "output_len": 45,
+    "ttft_target_ms": 269.79826801722186,
+    "tpot_target_ms": 80.10093645249901,
+    "arrival_time_s": 10.66190638223144
+  },
+  {
+    "req_id": "req_0004",
+    "group": "A",
+    "input_len": 64,
+    "output_len": 42,
+    "ttft_target_ms": 409.44181849646804,
+    "tpot_target_ms": 67.01252582589959,
+    "arrival_time_s": 10.683020524159067
+  }
+]
